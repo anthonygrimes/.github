@@ -1,7 +1,6 @@
-
 # Contributing Guide
 
-Thank you for visiting my contribution guide and for taking an interest in my project and more importantly the willingness to contribute!
+Thank you for taking an interest in my project and more importantly the willingness to contribute!
 
 This document serves as a general purpose guide - individual projects may have their own additional contribution guidelines.
 
@@ -9,7 +8,7 @@ This document serves as a general purpose guide - individual projects may have t
 
 If you're completely new to the project and want to help out, please review the `good first issue` labeled issues.
 
-These serve as good stepping stone issues which should introduce you to development, review and release process.
+These serve as good stepping stone issues which should introduce you to the development, review and release process.
 
 Don't worry if there isn't any `good first issue` labeled issues, reach out and lets see where we can work together.
 
@@ -26,9 +25,9 @@ Please follow these principles when making contributions of any kind:
 
 ### AI Usage Guidelines
 
-The use of AI in the design, developement, review or in other aspects of the project is permitted. Please follow these principles when using AI:
+The use of AI in the design, developement, review or in other aspects of the project is permitted. However, we ask that you follow these principles when using AI:
 
-- Callout where AI was used as part of the pull request, specific details don't matter. It's enough to say "AI used for code generation", "AI used for designs", and so on
+- Callout anywhere AI was used as part of the pull request. You don't have to be overly specific, it's enough to say "AI used for code generation", "AI used for designs", and so on
 - Attribute changes to AI. Make use of the `Co-authored-by` trailer in commit messages to denote AI usage. A model name, or just "AI" is sufficient here
 
 ### Raising an Issue
@@ -46,7 +45,7 @@ Raising an issue can feel daunting, don't stress, follow the guided templates wh
 1. Fork the repository
 2. Clone it down locally
 3. Build the project successfully from `main`
-4. Create a new feature branch with the following convention `feature/<issue_number>/<username>`
+4. Create a new feature branch with the following convention `feature/<issue_number>/<username>` if your change targets an issue, or give it an appropiate name if not
 5. Commit your changes using the  [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/) specification. See  
 6. Squash changes if needed or appropriate
 
